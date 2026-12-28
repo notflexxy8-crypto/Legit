@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "legitclient",
+  "version": "1.0.0",
+  "name": "Legit Client",
+  "description": "PvP quality-of-life HUD client.",
+  "environment": "client",
+  "entrypoints": { "client": ["com.lwkvo1d.legit.LegitClient"] },
+  "depends": { "fabricloader": ">=0.18.1", "minecraft": "~1.21.11", "java": ">=21", "fabric-api": "*" }
+}
